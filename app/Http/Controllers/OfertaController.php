@@ -12,7 +12,9 @@ class OfertaController extends Controller
      */
     public function index()
     {
-        //
+        return view('ofertas.oferta-index',) 
+        ->with(['ofertas' => Oferta::all()
+        ]);
     }
 
     /**
@@ -20,7 +22,7 @@ class OfertaController extends Controller
      */
     public function create()
     {
-        //
+        return view('ofertas.oferta-create');
     }
 
     /**
@@ -28,7 +30,7 @@ class OfertaController extends Controller
      */
     public function store(Request $request)
     {
-        //
+        
     }
 
     /**
